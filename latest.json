@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "3.84.900",
-    "version_code": 1902,
-    "release_id": "v3.84.900",
-    "published_at": "2026-11-29T12:01:54.342223+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v3.84.900/Mamulat_3.84.384.apk",
-    "apk_size_bytes": 27213100,
-    "sha256": "9ff954cd63d64ad4b1ca555f009a1a4a6fa42dc0a2c278c8fe7adeb790eb4705",
+    "version_name": "3.85.900",
+    "version_code": 1903,
+    "release_id": "v3.85.900",
+    "published_at": "2026-11-29T13:20:37.910969+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v3.85.900/Mamulat_3.85.385.apk",
+    "apk_size_bytes": 27219425,
+    "sha256": "cde03618af73100c898e490342836a853905d2bb869370951f2cb64d3cb4ab5e",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "نئے ورژن کی واضح اطلاع، ابھی اپ ڈیٹ کریں یا بعد میں، اور ایپ کھلی ہونے پر زیادہ جلد اپ ڈیٹ چیک۔",
-    "notes_en": "New update-available dialog with version, size and release notes, Update now or Later, and more frequent foreground checks."
+    "notes_ur": "ہوم کی بہتر ترتیب، شہر کا نام، مختصر اور واضح پیش رفت کے لیبل، نماز اور ترجیحات کے بہتر کارڈ، اور آج کی سنت و دعاؤں کے نئے انداز۔",
+    "notes_en": "Refreshed Home: configured city, compact progress legends, accurate weekly charts, responsive prayer and priority tiles, and polished Sunnah and Dua cards."
   }
 }
