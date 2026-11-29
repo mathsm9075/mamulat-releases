@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mamulat stable update feed",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "channel",
+    "package_name",
+    "status",
+    "release"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "channel": {
+      "const": "stable"
+    },
+    "package_name": {
+      "const": "com.mamulat.yomiya"
+    },
+    "status": {
+      "enum": [
+        "unavailable",
+        "available"
+      ]
+    },
+    "release": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "unavailable"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "release": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "release": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "version_name",
+              "version_code",
+              "release_id",
+              "published_at",
+              "apk_url",
+              "apk_size_bytes",
+              "sha256",
+              "signing_cert_sha256",
+              "min_android_sdk",
+              "notes_ur",
+              "notes_en"
+            ],
+            "properties": {
+              "version_name": {
+                "type": "string",
+                "pattern": "^[0-9]+(\\.[0-9]+)+$"
+              },
+              "version_code": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "release_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "published_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "apk_url": {
+                "type": "string",
+                "pattern": "^https://github\\.com/mathsm9075/mamulat-releases/releases/download/"
+              },
+              "apk_size_bytes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9]{64}$"
+              },
+              "signing_cert_sha256": {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9]{64}$"
+              },
+              "min_android_sdk": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "notes_ur": {
+                "type": "string"
+              },
+              "notes_en": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
