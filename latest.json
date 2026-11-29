@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "3.82.900",
-    "version_code": 1900,
-    "release_id": "v3.82.900",
-    "published_at": "2026-11-29T10:17:53.135370+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v3.82.900/Mamulat_3.82.382.apk",
-    "apk_size_bytes": 27201578,
-    "sha256": "1af2fa847136cda1c305c323319137a2a1362a3d15c9716243eb4e2bf286f45c",
+    "version_name": "3.83.900",
+    "version_code": 1901,
+    "release_id": "v3.83.900",
+    "published_at": "2026-11-29T10:38:53.029739+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v3.83.900/Mamulat_3.83.383.apk",
+    "apk_size_bytes": 27206216,
+    "sha256": "930de77196d16b367a344f3747539d0191756780793ea30aa29b93d98edbcec0",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "موجودہ نماز اور اس کے ختم ہونے کا وقت، ہوم پر پیش رفت اور خلاصہ ساتھ ساتھ، پروفائل و یاد دہانیوں کی بحالی، اور خودکار اپ ڈیٹ۔",
-    "notes_en": "Current prayer and its end time, paired Home shortcuts, profile and reminder recovery, and consent-based Smart Update."
+    "notes_ur": "اگلی نماز کا وقت، آج کی سنت اور دعاؤں کا نیا سلائیڈر، اور پہلی خودکار اپ ڈیٹ کی آزمائش۔",
+    "notes_en": "Simpler next-prayer display, swipeable daily Sunnah and Duas carousel, and first in-place Smart Update test."
   }
 }
