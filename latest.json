@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "6.2.900",
-    "version_code": 1940,
-    "release_id": "v6.2.900",
-    "published_at": "2026-12-04T14:57:23.466558+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.2.900/Mamulat_6.2.438.apk",
-    "apk_size_bytes": 27793060,
-    "sha256": "9724a99f12f9538d5e4ef420c41801524225954e21445cba72991811f648bce5",
+    "version_name": "6.3.900",
+    "version_code": 1941,
+    "release_id": "v6.3.900",
+    "published_at": "2026-12-04T15:23:38.640012+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.3.900/Mamulat_6.3.440.apk",
+    "apk_size_bytes": 27793484,
+    "sha256": "a1531bfc861eb50bd7e6e743b633bd328d14df9068b3d3504e1ab2ed4be50b71",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "نظر بر قدم کا نیا ڈیزائن (آسمانی رنگوں کی پٹی میں سورج کا سفر)، سنتوں کی عبارت ہلکے نستعلیق میں، سنت کی تصویر اسٹیٹس یا کسی کو بھیجنا، علیکم بسنتی کی روز نہ ہونے والی سنتیں الگ، مختصر «مزید» اور مراقبہ کا نیا ڈائل۔",
-    "notes_en": "New Nazar bar Qadam design (the sun path on a strip of sky), lighter Sunnah text, Sunnah pictures to a status or a person, non-daily Sunnah grouped, a shorter More tab and a new Muraqaba dial."
+    "notes_ur": "«علیکم بسنتی» والا ورژن بھی اب ایپ کے اندر سے اپ ڈیٹ ہو سکتا ہے (اپنی الگ اپ ڈیٹس سے)۔ ساتھ میں 6.2 کی سب تبدیلیاں: نظر بر قدم کا نیا ڈیزائن، ہلکی نستعلیق عبارت، سنت کی تصویر، مراقبہ کا نیا ڈائل۔",
+    "notes_en": "The «Alaikum bi Sunnati» version can now update itself in the app too (from its own updates). Includes everything in 6.2: the new Nazar bar Qadam design, lighter Sunnah text, Sunnah pictures and the new Muraqaba dial."
   }
 }
