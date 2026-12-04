@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "3.86.900",
-    "version_code": 1904,
-    "release_id": "v3.86.900",
-    "published_at": "2026-11-29T14:30:05.979211+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v3.86.900/Mamulat_3.86.387.apk",
-    "apk_size_bytes": 27227936,
-    "sha256": "8048c8392cf326170cc3ac34acf2093eb0a69ba504484a338e1eedce6e1fd3bf",
+    "version_name": "6.2.900",
+    "version_code": 1940,
+    "release_id": "v6.2.900",
+    "published_at": "2026-12-04T14:57:23.466558+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.2.900/Mamulat_6.2.438.apk",
+    "apk_size_bytes": 27793060,
+    "sha256": "9724a99f12f9538d5e4ef420c41801524225954e21445cba72991811f648bce5",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "خانقاہ کے گنبد، فجر اور مغرب کے مطابق خودکار منظر، دن اور رات کا انتخاب اور ہوم کی بہتر پیش رفت۔",
-    "notes_en": "Khanqah dome imagery, automatic Fajr and Maghrib appearance switching, manual day and night selection, and refined Home progress graphics."
+    "notes_ur": "نظر بر قدم کا نیا ڈیزائن (آسمانی رنگوں کی پٹی میں سورج کا سفر)، سنتوں کی عبارت ہلکے نستعلیق میں، سنت کی تصویر اسٹیٹس یا کسی کو بھیجنا، علیکم بسنتی کی روز نہ ہونے والی سنتیں الگ، مختصر «مزید» اور مراقبہ کا نیا ڈائل۔",
+    "notes_en": "New Nazar bar Qadam design (the sun path on a strip of sky), lighter Sunnah text, Sunnah pictures to a status or a person, non-daily Sunnah grouped, a shorter More tab and a new Muraqaba dial."
   }
 }
