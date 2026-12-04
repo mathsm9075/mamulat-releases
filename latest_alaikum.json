@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "channel": "alaikum",
+  "package_name": "com.mamulat.yomiya",
+  "status": "available",
+  "release": {
+    "version_name": "6.3.900",
+    "version_code": 1941,
+    "release_id": "v6.3.900",
+    "published_at": "2026-12-04T15:23:38.640012+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.3.900/Mamulat_6.3.440_private_alaikum.apk",
+    "apk_size_bytes": 27793286,
+    "sha256": "ba0db783a53d2434b8d6ddc0dbcd80965dc60060a328f4b881a363cce6c1127f",
+    "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
+    "min_android_sdk": 21,
+    "notes_ur": "«علیکم بسنتی» والا ورژن بھی اب ایپ کے اندر سے اپ ڈیٹ ہو سکتا ہے (اپنی الگ اپ ڈیٹس سے)۔ ساتھ میں 6.2 کی سب تبدیلیاں: نظر بر قدم کا نیا ڈیزائن، ہلکی نستعلیق عبارت، سنت کی تصویر، مراقبہ کا نیا ڈائل۔",
+    "notes_en": "The «Alaikum bi Sunnati» version can now update itself in the app too (from its own updates). Includes everything in 6.2: the new Nazar bar Qadam design, lighter Sunnah text, Sunnah pictures and the new Muraqaba dial."
+  }
+}
