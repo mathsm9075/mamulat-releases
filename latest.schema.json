@@ -15,7 +15,10 @@
       "const": 1
     },
     "channel": {
-      "const": "stable"
+      "enum": [
+        "stable",
+        "alaikum"
+      ]
     },
     "package_name": {
       "const": "com.mamulat.yomiya"

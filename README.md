@@ -2,7 +2,7 @@
 
 راہِ سلوک قدم بقدم
 
-یہ معمولات اینڈرائیڈ ایپ کی منظور شدہ ریلیز اور اپ ڈیٹس کا سرکاری ذخیرہ ہے۔ فی الحال کوئی عوامی ریلیز شائع نہیں ہوئی۔ نئی ریلیز دستیاب ہونے پر یہاں سے حاصل کریں۔
+یہ معمولات اینڈرائیڈ ایپ کی منظور شدہ ریلیز اور اپ ڈیٹس کا سرکاری ذخیرہ ہے۔ ہر ریلیز میں دو فائلیں ہیں: عام ورژن، اور «علیکم بسنتی» والا ورژن۔ دونوں ایپ کے اندر سے اپنی اپنی اپ ڈیٹ لیتے ہیں۔
 
 [تازہ ترین ریلیز / Latest release](https://github.com/mathsm9075/mamulat-releases/releases/latest) · [تمام ورژن / All releases](https://github.com/mathsm9075/mamulat-releases/releases)
 
@@ -14,4 +14,11 @@ Download only an approved APK from this repository. Open it and follow Android's
 
 ## Updates
 
-The stable update feed is `latest.json`. Until an approved APK is published, it reports `status: unavailable` and `release: null`. Clients must treat this as no update. Only signed, approved public APKs are distributed here; private testing builds, source code and credentials are excluded.
+Two update feeds, one per channel; an installed app reads only its own and accepts only an APK of its own channel, so neither version can replace the other:
+
+- `latest.json` — channel `stable`, the standard app (`Mamulat_X.apk`)
+- `latest_alaikum.json` — channel `alaikum`, the version with «علیکم بسنتی» (`Mamulat_X_private_alaikum.apk`)
+
+Test builds (channel `private`) never update themselves. A feed with `status: unavailable` and `release: null` means no update. Only signed, approved APKs are published here; source code and credentials are not.
+
+دو فیڈ ہیں: `latest.json` عام ورژن کے لیے اور `latest_alaikum.json` «علیکم بسنتی» والے ورژن کے لیے۔ ہر ایپ صرف اپنی فیڈ سے اپ ڈیٹ لیتی ہے۔ آزمائشی ورژن خود اپ ڈیٹ نہیں ہوتے۔
