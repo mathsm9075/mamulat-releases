@@ -1,0 +1,3 @@
+# Exclude all tracked files from generated source archives at future release tags.
+# This does not affect raw update feeds or uploaded APK release assets.
+* export-ignore

@@ -22,3 +22,11 @@ Two update feeds, one per channel; an installed app reads only its own and accep
 Test builds (channel `private`) never update themselves. A feed with `status: unavailable` and `release: null` means no update. Only signed, approved APKs are published here; source code and credentials are not.
 
 دو فیڈ ہیں: `latest.json` عام ورژن کے لیے اور `latest_alaikum.json` «علیکم بسنتی» والے ورژن کے لیے۔ ہر ایپ صرف اپنی فیڈ سے اپ ڈیٹ لیتی ہے۔ آزمائشی ورژن خود اپ ڈیٹ نہیں ہوتے۔
+
+## Distribution and rights / حقوق و تقسیم
+
+This repository is an update-distribution endpoint, not an open-source application repository. GitHub's automatic “Source code” archives are repository snapshots, not the Mamulat Flutter source. Future release archives exclude repository files using Git export attributes. The update metadata remains publicly readable so installed apps can update.
+
+Copyright © 2026 Mamulat. All rights reserved in the original application code, original artwork and branding. Official APKs may be downloaded, installed and used as intended. Publication of the APKs does not grant a license to copy, modify or redistribute the proprietary application code or branding. Third-party components and content remain subject to their applicable licenses and rights.
+
+یہ ذخیرہ صرف منظور شدہ ایپ اپ ڈیٹس کے لیے ہے۔ یہاں اصل فلٹر سورس کوڈ موجود نہیں۔ معمولات کی اصل ایپ اور برانڈ کے حقوق محفوظ ہیں۔ تیسرے فریق کے مواد پر ان کے متعلقہ حقوق و لائسنس لاگو ہیں۔
