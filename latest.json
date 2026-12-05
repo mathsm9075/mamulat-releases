@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "6.4.900",
-    "version_code": 1942,
-    "release_id": "v6.4.900",
-    "published_at": "2026-12-05T11:08:40.124510+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.4.900/Mamulat_6.4.446.apk",
-    "apk_size_bytes": 27796284,
-    "sha256": "cbeb3507d26b0dfff57f8bc54760629801b87e014762df3977370fd221da2f72",
+    "version_name": "6.5.900",
+    "version_code": 1943,
+    "release_id": "v6.5.900",
+    "published_at": "2026-12-05T15:11:36.234389+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.5.900/Mamulat_6.5.447.apk",
+    "apk_size_bytes": 27797365,
+    "sha256": "13621b321382284263f28779f1b753674403fa1a960253c56ba29f7cb38cfcb3",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "مراقبہ ٹائمر میں گنبد دوبارہ، اوپر محراب کی صورت میں؛ ترتیبات ← ایپ اپ ڈیٹ میں ورژن کی قسم اور خودکار اپ ڈیٹ کی حالت۔",
-    "notes_en": "The Muraqaba timer has the dome again, as an arch at the top; Settings, App update shows which version this is and whether it updates itself."
+    "notes_ur": "نئی تنصیب میں نیا ہوم انداز، خودکار روشن و تاریک، روشنی کے مطابق اور داخلِ سلسلہ کے تمام معمولات پہلے سے منتخب ہیں۔ دونوں ورژنز میں خودکار اپ ڈیٹ پہلے سے فعال ہے۔",
+    "notes_en": "New installations default to the new Home look, automatic day/night, room-light adaptation and all Silsila practices. Automatic updates default to on for both channels; saved choices remain respected."
   }
 }
