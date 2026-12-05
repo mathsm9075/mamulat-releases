@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "6.3.900",
-    "version_code": 1941,
-    "release_id": "v6.3.900",
-    "published_at": "2026-12-04T15:23:38.640012+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.3.900/Mamulat_6.3.440.apk",
-    "apk_size_bytes": 27793484,
-    "sha256": "a1531bfc861eb50bd7e6e743b633bd328d14df9068b3d3504e1ab2ed4be50b71",
+    "version_name": "6.4.900",
+    "version_code": 1942,
+    "release_id": "v6.4.900",
+    "published_at": "2026-12-05T11:08:40.124510+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.4.900/Mamulat_6.4.446.apk",
+    "apk_size_bytes": 27796284,
+    "sha256": "cbeb3507d26b0dfff57f8bc54760629801b87e014762df3977370fd221da2f72",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "«علیکم بسنتی» والا ورژن بھی اب ایپ کے اندر سے اپ ڈیٹ ہو سکتا ہے (اپنی الگ اپ ڈیٹس سے)۔ ساتھ میں 6.2 کی سب تبدیلیاں: نظر بر قدم کا نیا ڈیزائن، ہلکی نستعلیق عبارت، سنت کی تصویر، مراقبہ کا نیا ڈائل۔",
-    "notes_en": "The «Alaikum bi Sunnati» version can now update itself in the app too (from its own updates). Includes everything in 6.2: the new Nazar bar Qadam design, lighter Sunnah text, Sunnah pictures and the new Muraqaba dial."
+    "notes_ur": "مراقبہ ٹائمر میں گنبد دوبارہ، اوپر محراب کی صورت میں؛ ترتیبات ← ایپ اپ ڈیٹ میں ورژن کی قسم اور خودکار اپ ڈیٹ کی حالت۔",
+    "notes_en": "The Muraqaba timer has the dome again, as an arch at the top; Settings, App update shows which version this is and whether it updates itself."
   }
 }
