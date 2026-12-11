@@ -5,15 +5,15 @@
   "status": "available",
   "release": {
     "version_name": "6.6.900",
-    "version_code": 1968,
-    "release_id": "v6.6.900",
-    "published_at": "2026-12-11T06:38:01.262512+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.6.900/Mamulat_6.6.489.apk",
-    "apk_size_bytes": 30715505,
-    "sha256": "e7857da5196bed21daa72b031808c4387a3eda2254685637bb756a88aa825f5f",
+    "version_code": 1969,
+    "release_id": "v6.6.901",
+    "published_at": "2026-12-11T07:14:23.474896+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.6.901/Mamulat_6.6.491.apk",
+    "apk_size_bytes": 30718298,
+    "sha256": "1423b9be696e52b0cb43e84f35251261711863491e3aeedf23005d8fba6d0031",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "نیا: مغلیہ انداز اور نیا ہوم، نیا شروع کا صفحہ، سنت وال پیپر، رنگ اور خط کے نئے انداز، معمولات اور نماز پر گزشتہ 7 دن کی پیش رفت، سنتوں کا تجزیہ، آسان ترتیبات، وقوفِ قلبی کا دل، اور «پردہ» میں بہتری۔ مکمل فہرست ایپ میں «نیا کیا ہے» میں۔",
-    "notes_en": "New: a Mughal look and a new Home, a new opening page, the Sunnah wallpaper, colour and font styles, the last 7 days on Mamulat and Namaz, simpler Settings, the Waquf-e-Qalbi heart and a living icon, Sunnah prayer by prayer, and a fuller «Cover». The full list is in the app, under «نیا کیا ہے»."
+    "notes_ur": "نیا: لاک اسکرین پر سنت وال پیپر کے لیے ‹ پچھلی · اگلی › بٹن (سنت وال پیپر کی ترتیب میں)۔ ساتھ میں 6.6 کی تمام نئی چیزیں: مغلیہ انداز، نیا ہوم، نیا شروع کا صفحہ، سنتوں کا تجزیہ اور مزید۔",
+    "notes_en": "New: ‹ Previous · Next › buttons for the Sunnah wallpaper on the lock screen (in the Sunnah wallpaper settings). With everything new in 6.6: the Mughal look, the new Home, the new opening page, Sunnah analysis and more."
   }
 }
