@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "6.5.900",
-    "version_code": 1943,
-    "release_id": "v6.5.900",
-    "published_at": "2026-12-05T15:11:36.234389+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.5.900/Mamulat_6.5.447.apk",
-    "apk_size_bytes": 27797365,
-    "sha256": "13621b321382284263f28779f1b753674403fa1a960253c56ba29f7cb38cfcb3",
+    "version_name": "6.6.900",
+    "version_code": 1968,
+    "release_id": "v6.6.900",
+    "published_at": "2026-12-11T06:38:01.262512+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.6.900/Mamulat_6.6.489.apk",
+    "apk_size_bytes": 30715505,
+    "sha256": "e7857da5196bed21daa72b031808c4387a3eda2254685637bb756a88aa825f5f",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "نئی تنصیب میں نیا ہوم انداز، خودکار روشن و تاریک، روشنی کے مطابق اور داخلِ سلسلہ کے تمام معمولات پہلے سے منتخب ہیں۔ دونوں ورژنز میں خودکار اپ ڈیٹ پہلے سے فعال ہے۔",
-    "notes_en": "New installations default to the new Home look, automatic day/night, room-light adaptation and all Silsila practices. Automatic updates default to on for both channels; saved choices remain respected."
+    "notes_ur": "نیا: مغلیہ انداز اور نیا ہوم، نیا شروع کا صفحہ، سنت وال پیپر، رنگ اور خط کے نئے انداز، معمولات اور نماز پر گزشتہ 7 دن کی پیش رفت، سنتوں کا تجزیہ، آسان ترتیبات، وقوفِ قلبی کا دل، اور «پردہ» میں بہتری۔ مکمل فہرست ایپ میں «نیا کیا ہے» میں۔",
+    "notes_en": "New: a Mughal look and a new Home, a new opening page, the Sunnah wallpaper, colour and font styles, the last 7 days on Mamulat and Namaz, simpler Settings, the Waquf-e-Qalbi heart and a living icon, Sunnah prayer by prayer, and a fuller «Cover». The full list is in the app, under «نیا کیا ہے»."
   }
 }
