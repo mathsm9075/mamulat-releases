@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "6.6.900",
-    "version_code": 1969,
-    "release_id": "v6.6.901",
-    "published_at": "2026-12-11T07:14:23.474896+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.6.901/Mamulat_6.6.491_private_alaikum.apk",
-    "apk_size_bytes": 30719312,
-    "sha256": "3951ed9793f1bd6c3289398eb34502006f18a7a669a8f91a2d109d430649c140",
+    "version_name": "6.8.938",
+    "version_code": 2014,
+    "release_id": "v6.8.938",
+    "published_at": "2026-12-18T11:48:14.107138+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.8.938/Mamulat_6.8.571_private_alaikum.apk",
+    "apk_size_bytes": 39864071,
+    "sha256": "0ac1796ed52500eb58df68fb3e676e139d0830bb236001a318359aa10714f412",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "نیا: لاک اسکرین پر سنت وال پیپر کے لیے ‹ پچھلی · اگلی › بٹن (سنت وال پیپر کی ترتیب میں)۔ ساتھ میں 6.6 کی تمام نئی چیزیں: مغلیہ انداز، نیا ہوم، نیا شروع کا صفحہ، سنتوں کا تجزیہ اور مزید۔",
-    "notes_en": "New: ‹ Previous · Next › buttons for the Sunnah wallpaper on the lock screen (in the Sunnah wallpaper settings). With everything new in 6.6: the Mughal look, the new Home, the new opening page, Sunnah analysis and more."
+    "notes_ur": "نیا: قدرتی آسمان، سنتوں کے نئے قدم اور «اپنی سنتیں»، تہجد اور فجر کا الارم، نماز میں «مسجد یا مقام» اور قضا کی یاد دہانی، موسم اور خانقاہ کا منظر، لمبے صفحات پر اوپر نیچے کے تیر، وقوفِ قلبی میں ایک دل 20 فیصد؛ اور بزرگوں کے لیے نئی ایپ «راہِ سلوک قدم بقدم (سادہ)»۔",
+    "notes_en": "New: the natural sky, new Sunnah steps and «My own Sunnah», the Tahajjud and Fajr alarm, Namaz «masjid or own place» and the qaza reminder, the weather and khanqah scenes, top/bottom arrows on long pages, one Waquf heart = 20%; and a new simple app for elders, «راہِ سلوک قدم بقدم (سادہ)»."
   }
 }
