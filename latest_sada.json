@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "channel": "sada",
+  "package_name": "com.mamulat.yomiya.sada",
+  "status": "available",
+  "release": {
+    "version_name": "6.8.938",
+    "version_code": 2014,
+    "release_id": "v6.8.938",
+    "published_at": "2026-12-18T11:48:14.107138+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.8.938/Mamulat_6.8.571_sada.apk",
+    "apk_size_bytes": 39214820,
+    "sha256": "7e64bbec88e1ec9cb873bc39ec219453df944857e29ec3564092121230f3395b",
+    "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
+    "min_android_sdk": 21,
+    "notes_ur": "نیا: قدرتی آسمان، سنتوں کے نئے قدم اور «اپنی سنتیں»، تہجد اور فجر کا الارم، نماز میں «مسجد یا مقام» اور قضا کی یاد دہانی، موسم اور خانقاہ کا منظر، لمبے صفحات پر اوپر نیچے کے تیر، وقوفِ قلبی میں ایک دل 20 فیصد؛ اور بزرگوں کے لیے نئی ایپ «راہِ سلوک قدم بقدم (سادہ)»۔",
+    "notes_en": "New: the natural sky, new Sunnah steps and «My own Sunnah», the Tahajjud and Fajr alarm, Namaz «masjid or own place» and the qaza reminder, the weather and khanqah scenes, top/bottom arrows on long pages, one Waquf heart = 20%; and a new simple app for elders, «راہِ سلوک قدم بقدم (سادہ)»."
+  }
+}
