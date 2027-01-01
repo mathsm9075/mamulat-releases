@@ -4,16 +4,16 @@
   "package_name": "com.mamulat.yomiya",
   "status": "available",
   "release": {
-    "version_name": "6.8.962",
-    "version_code": 2038,
-    "release_id": "v6.8.962",
-    "published_at": "2026-12-27T19:24:40.317721+00:00",
-    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.8.962/Mamulat_6.8.962.apk",
-    "apk_size_bytes": 53241062,
-    "sha256": "c8739c3eda524e9715ece17051253349ee0fff1231b64e3765190f13dceea4ea",
+    "version_name": "6.8.976",
+    "version_code": 2052,
+    "release_id": "v6.8.976",
+    "published_at": "2027-01-01T06:34:48.957453+00:00",
+    "apk_url": "https://github.com/mathsm9075/mamulat-releases/releases/download/v6.8.976/Mamulat_6.8.976.apk",
+    "apk_size_bytes": 60202961,
+    "sha256": "dcf1de48ad8cf684613656d55f64b1c1329dae064a3bf2b23ef6c25dd87b4453",
     "signing_cert_sha256": "e135b9e83294d26fbe53fe5e12c9f3341ed69aa5c18ea202726e493675acf176",
     "min_android_sdk": 21,
-    "notes_ur": "نیا: پوری ایپ کا ایک ہی مکمل انداز، نو رنگوں میں؛ «آج کا ملفوظ»؛ اپنا دن بول کر یا لکھ کر درج کریں؛ سمارٹ ریمائنڈر اور ہر ریمائنڈر کی اپنی آواز؛ «معاون» اور پوری ایپ کی ایک ہی تلاش؛ «میرا سفر» اور «ہفتے کی سنتیں»؛ سفر میں شہر کا سوال؛ «سنت وال پیپر» اور «خوبصورت کارڈ بنائیں» کے نئے ڈیزائن۔ آپ کے سب اندراجات محفوظ رہتے ہیں۔",
-    "notes_en": "New: one finished look for the whole app, in nine colours; «Today’s Malfooz»; say or type your day; smarter reminders, each with its own sound; Muaavin, the helper, and one search for the whole app; «My journey» and «Sunnahs of the week»; the city question when you travel; new designs for the «Sunnah wallpaper» and «Make a beautiful card». All your records stay."
+    "notes_ur": "نیا: «سنیں»، اب ہر ملفوظ سن بھی سکتے ہیں؛ 162 نئے اقتباسات، اور ایپ کھولنے پر ہر بار نیا اقتباس؛ سلسلہ والوں کے لیے «خانقاہ» کا صفحہ اور «سفر در وطن»؛ خلاصہ رجسٹر کی شکل میں بھی؛ ہوم کا منظر مکمل اور تین ہلکے رنگ؛ اندراج میں «تکبیرِ اولیٰ»؛ خواتین کے لیے «قضا روزے»۔ آپ کے سب اندراجات محفوظ رہتے ہیں۔",
+    "notes_en": "New: «Listen», every passage can now be heard; 162 new passages, and a new one each time you open the app; the «Khanqah» page and «Safar dar watan» for those in the Silsila; the summary also as a register; the whole scene on Home and three light colours; «Takbeer-e-ula» in the entry; «Qaza fasts» for sisters. All your records stay."
   }
 }
